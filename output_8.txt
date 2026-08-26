@@ -1,0 +1,5 @@
+Enter declarations and expressions:
+Declared a as int
+Declared b as int
+Declared c as int
+No type mismatch in expression: a = ...

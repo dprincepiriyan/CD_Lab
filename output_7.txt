@@ -1,0 +1,4 @@
+Enter expression:
+t1 = c * d
+t2 = b + t1
+a = t2

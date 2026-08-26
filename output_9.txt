@@ -1,0 +1,10 @@
+Enter TAC statements (Ctrl+D to exit):
+
+// Constant Folding: 2 + 4 -> 6
+a = 6
+
+// Algebraic Simplification: x * 1 -> x
+b = d
+
+// Strength Reduction: x * 2 -> x + x
+c = s + s
